@@ -1,0 +1,11 @@
+{
+  "name":"urmila","author":"Urmila contributors","version":"0.1.0",
+  "keywords":["pebble-app"],"private":true,"dependencies":{},
+  "pebble":{
+    "displayName":"Urmila","uuid":"6bca600c-e433-4f32-8f9e-9a692c20df45",
+    "sdkVersion":"3","manifestVersion":2,"enableMultiJS":true,
+    "targetPlatforms":["flint"],"watchapp":{"watchface":false},
+    "usesPermissions":[{"name":"LocalNetwork","reason":"Relay tilt to the Android app on this phone","required":true}],
+    "messageKeys":["x","z","buzz","ack"],"resources":{"media":[]}
+  }
+}
