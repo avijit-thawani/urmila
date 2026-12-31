@@ -13,9 +13,6 @@ Slip the strapless watch into a buttoned breast pocket or [clip it to any tee](d
 
 ## Two nights in my test setup
 ![Posture, movement, sleep stages and audio detections over time. The Mac flagged 78 minutes with nudges off. The phone flagged 10 minutes with four confirmed nudges.](docs/nights-78-10.png)
-
-The Mac flagged 78 minutes on the first night. The phone flagged 10 on the second and sent four nudges. The two detectors differ.
-
 The watch agreed with camera labels **97.3%** of the time over 12.7 hours used for tuning. The snoring detector scored **0.69 F1** against a separate bedside mic across three held-out nights. [See the results](docs/evidence.md).
 
 ## Does your watch have the hardware?
